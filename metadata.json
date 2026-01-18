@@ -1,0 +1,7 @@
+{
+  "name": "Daytona Sandbox Manager",
+  "description": "A dashboard to manage Daytona sandboxes. features listing, creating, and managing lifecycle states of sandboxes using the Daytona API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
